@@ -4,7 +4,7 @@
 
 ![CryptoLedger dashboard showing expense approvals, monthly spending, and breakdowns by department, category, and project](docs/screenshots/dashboard.png)
 
-*All screenshots show the Vue app with simulated API responses, including fictional users, expenses, audit entries, and Merkle roots.*
+*The dashboard and Screenshots gallery use simulated API responses. The tamper detection demo uses the live backend and a disposable PostgreSQL database.*
 
 ## 🚀 Key Features
 
@@ -16,6 +16,16 @@
 - **🎭 Granular RBAC**: A sophisticated Role-Based Access Control system with 5 distinct roles: Employee, Dept Manager, Finance Manager, Admin, and CEO.
 - **🛡️ Immutable Audit Trail**: A permanent, chained record of all sensitive actions, including approvals, rejections, and data viewing.
 - **📊 Real-time Analytics**: Interactive dashboard providing deep insights into spending by department, category, and project.
+
+## 🛡️ Tamper Detection Demo
+
+CryptoLedger verified all 12 seeded expenses. A direct SQL update then changed the seventh expense from **RM 1,280 to RM 9,280** without changing its stored hash. On the next check, CryptoLedger recomputed the BLAKE2b hash, stopped at record 7, and identified the same expense ID that PostgreSQL returned.
+
+![Hash chain verification passes, PostgreSQL updates one expense, and the next check detects a hash mismatch at record 7](docs/screenshots/tamper-detection.gif)
+
+| Before · 12 records verified | After · Hash mismatch at record 7 |
+|:---:|:---:|
+| ![Chain intact for all 12 expenses](docs/screenshots/chain-before.png) | ![Tampering detected at record 7 with the affected expense ID](docs/screenshots/chain-after.png) |
 
 ## 📸 Screenshots
 
