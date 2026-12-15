@@ -2,6 +2,10 @@
 
 **CryptoLedger** is a state-of-the-art, cryptographically secure expense management system built as a Final Year Project (FYP). It leverages advanced encryption and integrity techniques to ensure that financial data is private, verifiable, and tamper-proof.
 
+![CryptoLedger dashboard showing expense approvals, monthly spending, and breakdowns by department, category, and project](docs/screenshots/dashboard.png)
+
+*All screenshots show the Vue app with simulated API responses, including fictional users, expenses, audit entries, and Merkle roots.*
+
 ## 🚀 Key Features
 
 - **🔐 Dual-Layer Encryption**: Sensitive financial data is encrypted on the client side (Layer 1) and wrapped in a system-level envelope (Layer 2) on the server.
@@ -12,6 +16,21 @@
 - **🎭 Granular RBAC**: A sophisticated Role-Based Access Control system with 5 distinct roles: Employee, Dept Manager, Finance Manager, Admin, and CEO.
 - **🛡️ Immutable Audit Trail**: A permanent, chained record of all sensitive actions, including approvals, rejections, and data viewing.
 - **📊 Real-time Analytics**: Interactive dashboard providing deep insights into spending by department, category, and project.
+
+## 📸 Screenshots
+
+| System integrity | Audit logs |
+|:---:|:---:|
+| ![Hash chain verification controls and Merkle checkpoints](docs/screenshots/integrity.png) | ![Audit history with timestamps, actors, actions, and record hashes](docs/screenshots/audit-logs.png) |
+| **Expense details** | **Submit an expense** |
+| ![Approval timeline for an equipment purchase awaiting payout](docs/screenshots/expense-details.png) | ![Equipment expense form with vendor details and receipt upload](docs/screenshots/submit-expense.png) |
+
+<details>
+<summary>User management</summary>
+
+![User directory showing roles, departments, and account status](docs/screenshots/user-management.png)
+
+</details>
 
 ## 🏗️ Technical Stack
 
